@@ -6,21 +6,22 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2010.
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kanagram\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-11 00:38+0000\n"
-"PO-Revision-Date: 2024-02-29 11:30+0200\n"
-"Last-Translator: Māris Nartišs <maris.kde@gmail.com>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: \n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 22.12.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 22.12.3\n"
 
 #. i18n: ectx: label, entry (currentVocabulary), group (kanagram)
 #: kanagram.kcfg:9
@@ -51,8 +52,8 @@ msgid ""
 "This setting allows you to set in seconds how much time is available for "
 "resolving the anagram."
 msgstr ""
-"Šis iestatījums ļauj norādīt sekundēs, cik daudz laika ir atlicis anagrammas "
-"atrisināšanai."
+"Šis iestatījums ļauj norādīt sekundēs, cik daudz laika ir pieejams "
+"anagrammas atrisināšanai."
 
 #. i18n: ectx: label, entry (scoreTime), group (kanagram)
 #: kanagram.kcfg:26
@@ -81,7 +82,7 @@ msgstr "Šis iestatījums ļauj iestatīt punktus par nepareizu atbildi."
 #: kanagram.kcfg:38
 #, kde-format
 msgid "This setting allows you to set the score associated with reveal answer."
-msgstr "Šis iestatījums ļauj iestatīt punkts par atbildes atklāšanu."
+msgstr "Šis iestatījums ļauj iestatīt punktus par atbildes atklāšanu."
 
 #. i18n: ectx: label, entry (skippedWordScore), group (kanagram)
 #: kanagram.kcfg:42
@@ -113,14 +114,14 @@ msgstr "Ieslēdz/izslēdz izrunāšanu."
 #: kanagram.kcfg:58
 #, kde-format
 msgid "Set the default translation"
-msgstr "Iestata noklusēto tulkojumu"
+msgstr "Iestata noklusējuma tulkojumu"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, MainSettingsWidget)
 #: kanagramconfigdialog.cpp:37 mainsettingswidget.ui:14
 #, kde-format
 msgctxt "@title:group main settings page name"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, VocabSettingsWidget)
 #: kanagramconfigdialog.cpp:42 vocabsettingswidget.ui:20
@@ -320,7 +321,7 @@ msgstr "Sayan Biswas"
 #: main.cpp:68
 #, kde-format
 msgid "Letters turned to clickable buttons"
-msgstr "Punkti pārvērsti par pogām"
+msgstr "Burti pārvērsti par noklikšķināmām pogām"
 
 #: main.cpp:69
 #, kde-format
@@ -416,7 +417,7 @@ msgstr "30 sekunžu"
 #: mainsettingswidget.ui:88 mainsettingswidget.ui:154
 #, kde-format
 msgid "45 Seconds"
-msgstr "45 sekundes"
+msgstr "45 sekunžu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_resolveTime)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_scoreTime)
@@ -638,7 +639,7 @@ msgid ""
 " Close dialog for new game "
 msgstr ""
 "\n"
-" Aizvērt jaunas spēles lodziņu "
+" Aizveriet dialoglodziņu, lai sāktu jaunu spēli "
 
 #: ui/Blackboard.qml:535
 #, kde-format
@@ -717,12 +718,12 @@ msgstr "Vai vēlaties saglabāt izmaiņas?"
 #: vocabedit.cpp:110
 #, kde-format
 msgid "Save Changes Dialog"
-msgstr "Izmaiņu saglabāšanas logs"
+msgstr "Izmaiņu saglabāšanas dialoglodziņš"
 
 #: vocabedit.cpp:131
 #, kde-format
 msgid "New Item"
-msgstr "Jauna vienība"
+msgstr "Jauns vienums"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, VocabEditWidget)
 #: vocabeditwidget.ui:13
@@ -751,7 +752,7 @@ msgid ""
 "it contains."
 msgstr ""
 "Vārdnīcas apraksts. Ja veidojat jaunu vārdnīcu, pievienojiet tai aprakstu, "
-"lai tās lietotāji var saprast, kādus vārdus šī vārdnīca satur."
+"lai tās lietotāji varētu saprast, kādus vārdus šī vārdnīca satur."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: vocabeditwidget.ui:130
@@ -853,7 +854,7 @@ msgstr "Lejupielādēt jaunu vārdnīcu"
 #: vocabsettingswidget.ui:73
 #, kde-format
 msgid "Edits the selected vocabulary."
-msgstr "Rediģē atvēlēto vārdnīcu."
+msgstr "Rediģē atlasīto vārdnīcu."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnEdit)
 #: vocabsettingswidget.ui:76
@@ -880,12 +881,10 @@ msgid "Description"
 msgstr "Apraksts"
 
 #, fuzzy
-#~| msgid "Kanagram"
 #~ msgid "kanagram"
 #~ msgstr "Kanagram"
 
 #, fuzzy
-#~| msgid "Hints"
 #~ msgid "Hint"
 #~ msgstr "Padomi"
 
@@ -915,12 +914,10 @@ msgstr "Apraksts"
 #~ msgstr "Kļūda"
 
 #, fuzzy
-#~| msgid "3 Seconds"
 #~ msgid "120 Seconds"
 #~ msgstr "3 sekundēm"
 
 #, fuzzy
-#~| msgid "3 Seconds"
 #~ msgid "300 Seconds"
 #~ msgstr "3 sekundēm"
 
