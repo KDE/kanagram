@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kanagram\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-11 00:38+0000\n"
-"PO-Revision-Date: 2026-11-23 17:57+0300\n"
+"PO-Revision-Date: 2026-12-30 00:26+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: label, entry (currentVocabulary), group (kanagram)
 #: kanagram.kcfg:9
@@ -52,7 +52,7 @@ msgid ""
 "This setting allows you to set in seconds how much time is available for "
 "resolving the anagram."
 msgstr ""
-"Bu ayar, çevrik sözcüğü çözmeniz için ne kadar süre kullanabileceğinizi "
+"Bu ayar, anagramı çözmeniz için ne kadar süre kullanabileceğinizi "
 "ayarlamanızı sağlar."
 
 #. i18n: ectx: label, entry (scoreTime), group (kanagram)
@@ -345,7 +345,7 @@ msgid ""
 "This setting allows you to set the length of time Kanagram's hint bubble is "
 "shown."
 msgstr ""
-"Bu ayar Kanagram’ın ipucu balonlarının ne kadar süre gösterileceğini ayalar."
+"Bu ayar Kanagram’ın ipucu balonlarının ne kadar süre gösterileceğini ayarlar."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: mainsettingswidget.ui:23
@@ -439,7 +439,7 @@ msgstr "Söz Dağarcığı Seçenekleri"
 #: mainsettingswidget.ui:112
 #, kde-format
 msgid "Play using:"
-msgstr "Kullanarak oyna:"
+msgstr "Şununla oyna:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox4)
 #: mainsettingswidget.ui:130
@@ -457,7 +457,7 @@ msgstr "Puan tutma amaçlı sayacı ayarla:"
 #: mainsettingswidget.ui:167
 #, kde-format
 msgid "Score Point Settings"
-msgstr "Puan Açıklamaları"
+msgstr "Puan Ayarları"
 
 #. i18n: ectx: property (text), widget (QLabel, textCorrectAnswer)
 #: mainsettingswidget.ui:174
